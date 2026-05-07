@@ -1,0 +1,27 @@
+{
+  "dependencies": {
+    "axios": "^1.15.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.5.1"
+  },
+  "name": "testeapi",
+  "version": "1.0.0",
+  "description": "No Dashboard do github clicar no botão NOVO/NEW",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node --watch index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thereapher/testeApi.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/thereapher/testeApi/issues"
+  },
+  "homepage": "https://github.com/thereapher/testeApi#readme"
+}
